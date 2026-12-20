@@ -12,6 +12,8 @@
   <a href="https://glama.ai/mcp/servers/krzysztofsurdy/snipaya-mcp"><img src="https://glama.ai/mcp/servers/krzysztofsurdy/snipaya-mcp/badges/score.svg" alt="snipaya-mcp on Glama"></a>
 </p>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-krzysztofsurdy-snipaya-mcp-3e434a1b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-krzysztofsurdy-snipaya-mcp-3e434a1b)
+
 Connect any MCP client that speaks stdio to [Snipaya](https://snipaya.app), the image and screenshot annotator for macOS. Your assistant can read the canvas, add arrows, text, shapes and callouts, redact sensitive data, crop, and export, while you watch the result in Snipaya.
 
 Snipaya has an MCP server built in, served over Streamable HTTP on `127.0.0.1`. `snipaya-mcp` is a thin bridge for clients that only start local stdio servers: it forwards every MCP message between the client and Snipaya, unchanged.
